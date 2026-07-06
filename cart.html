@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AthletiX | Cart</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="cart.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+                <a href="index.html">ATHLETIX</a>
+            </div>
+
+            <ul class="nav-links">
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="shop.html">Shop</a></li>
+
+                <li>
+                    <a href="cart.html">
+                        Cart
+                        <span id="cart-count">0</span>
+                    </a>
+                </li>
+
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- PAGE TITLE -->
+
+    <section class="cart-header">
+
+        <h1>Your Cart</h1>
+
+        <p>
+            Review your selected items.
+        </p>
+
+    </section>
+
+    <!-- CART ITEMS -->
+
+    <section class="cart-container">
+
+        <div id="cart-items">
+
+        </div>
+
+    </section>
+
+    <!-- SUMMARY -->
+
+    <section class="summary">
+
+        <h2>
+            Total:
+            <span id="cart-total">$0</span>
+        </h2>
+
+        <button id="checkout-btn">
+            Checkout
+        </button>
+
+        <a href="shop.html">
+    <button id="continue-btn">
+        Continue Shopping
+    </button>
+           </a>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h2>ATHLETIX</h2>
+
+        <p>Performance Starts Here.</p>
+
+    </footer>
+
+    <script src="cart.js"></script>
+
+</body>
+
+</html>

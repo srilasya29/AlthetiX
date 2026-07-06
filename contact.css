@@ -1,0 +1,153 @@
+body{
+    background:#0F172A;
+    color:white;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.contact-header{
+    padding-top:120px;
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.contact-header h1{
+    font-size:3rem;
+    color:#2563EB;
+}
+
+.contact-container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+
+    padding-bottom:60px;
+}
+
+.contact-info{
+    background:#1E293B;
+    padding:30px;
+    border-radius:15px;
+}
+
+.contact-info h2{
+    color:#2563EB;
+    margin-bottom:20px;
+}
+
+.contact-info p{
+    margin-bottom:15px;
+    line-height:1.6;
+}
+
+.contact-form{
+    background:#1E293B;
+    padding:30px;
+    border-radius:15px;
+}
+
+.contact-form h2{
+    color:#2563EB;
+    margin-bottom:20px;
+}
+
+.contact-form input,
+.contact-form textarea{
+
+    width:100%;
+    padding:15px;
+
+    margin-bottom:15px;
+
+    border:none;
+    border-radius:8px;
+
+    outline:none;
+}
+
+.contact-form textarea{
+    resize:none;
+    height:150px;
+}
+
+.contact-form button{
+
+    background:#2563EB;
+    color:white;
+
+    border:none;
+
+    padding:15px 30px;
+
+    border-radius:30px;
+
+    cursor:pointer;
+}
+
+.contact-form button:hover{
+    opacity:0.9;
+}
+
+.social-icons{
+    margin-top:20px;
+}
+
+.social-icons i{
+    font-size:1.5rem;
+    margin-right:15px;
+    cursor:pointer;
+}
+
+.map{
+    margin-top:30px;
+    height:250px;
+    border-radius:15px;
+    overflow:hidden;
+}
+
+.map iframe{
+    width:100%;
+    height:100%;
+    border:none;
+}
+
+.toast{
+
+    position:fixed;
+
+    bottom:30px;
+    left:50%;
+
+    transform:translateX(-50%);
+
+    background:#2563EB;
+
+    color:white;
+
+    padding:15px 25px;
+
+    border-radius:10px;
+
+    opacity:0;
+
+    transition:.4s;
+}
+
+.toast.show{
+    opacity:1;
+}
+
+@media(max-width:768px){
+
+    .contact-container{
+        grid-template-columns:1fr;
+    }
+
+    .contact-header h1{
+        font-size:2.2rem;
+    }
+
+}

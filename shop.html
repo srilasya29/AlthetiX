@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AthletiX | Shop</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="shop.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                <a href="index.html">ATHLETIX</a>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li>
+                    <a href="cart.html">
+                        Cart
+                        <span id="cart-count">0</span>
+                    </a>
+                </li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <!-- SHOP HERO -->
+
+    <section class="shop-hero">
+
+        <div class="shop-overlay"></div>
+
+        <div class="shop-content">
+
+            <h1>ATHLETIX SHOP</h1>
+
+            <p>
+                Explore premium sports gear, footwear,
+                and sportswear for every athlete.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- FILTER SECTION -->
+
+    <section class="filters">
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search products..."
+            >
+
+        </div>
+
+        <div class="filter-controls">
+
+            <select id="categoryFilter">
+
+                <option value="all">All Sports</option>
+
+                <option value="cricket">Cricket</option>
+                <option value="football">Football</option>
+                <option value="basketball">Basketball</option>
+                <option value="badminton">Badminton</option>
+                <option value="tennis">Tennis</option>
+                <option value="swimming">Swimming</option>
+                <option value="gym">Gym & Fitness</option>
+                <option value="sportswear">Sportswear</option>
+                <option value="footwear">Footwear</option>
+
+            </select>
+
+            <select id="sortFilter">
+
+                <option value="default">Sort By</option>
+
+                <option value="priceLow">
+                    Price Low → High
+                </option>
+
+                <option value="priceHigh">
+                    Price High → Low
+                </option>
+
+                <option value="rating">
+                    Highest Rated
+                </option>
+
+            </select>
+
+        </div>
+
+    </section>
+
+    <!-- PRODUCT SECTION -->
+
+    <section class="products-section">
+
+        <div id="products-container" class="products-grid">
+
+            <!-- JS inserts products here -->
+
+        </div>
+
+    </section>
+
+    <!-- WISHLIST SIDEBAR -->
+
+    <div id="wishlist-sidebar" class="wishlist-sidebar">
+
+        <div class="wishlist-header">
+
+            <h2>Wishlist</h2>
+
+            <button id="closeWishlist">
+                ✕
+            </button>
+
+        </div>
+
+        <div id="wishlist-items">
+
+        </div>
+
+    </div>
+
+    <!-- FLOATING BUTTON -->
+
+    <button id="wishlist-btn" class="wishlist-btn">
+
+        ❤
+
+    </button>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h2>ATHLETIX</h2>
+
+        <p>Performance Starts Here.</p>
+
+        <div class="socials">
+
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-facebook"></i>
+            <i class="fab fa-x-twitter"></i>
+
+        </div>
+
+    </footer>
+
+    <!-- TOAST -->
+
+    <div id="toast" class="toast">
+
+        Item Added
+
+    </div>
+
+    <script src="shop.js"></script>
+
+</body>
+
+</html>
